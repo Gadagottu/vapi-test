@@ -1,0 +1,18 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Excel files (if they contain sensitive data)
+*.xlsx
+
+# Virtual environment
+venv/
+env/
